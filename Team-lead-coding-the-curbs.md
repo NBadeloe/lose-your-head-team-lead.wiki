@@ -41,4 +41,5 @@ Ik vond het goed gaan voor een eerste keer. Ik heb mijn 1e jaars beter leren ken
 
 
 <img src="https://github.com/NBadeloe/lose-your-head-team-lead/blob/main/3%20gezichts%20punten.jpg" alt="drawing" width="600" height="600">
+
 3 gezichtspunten opdracht
